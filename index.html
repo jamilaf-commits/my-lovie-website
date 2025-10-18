@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My love</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>For My Prince ❤
+  <p class="quote"> " You are my today and all of my tomorrow."</p>
+  </header>
+  <div class="hearts-container"> 
+    <div class="heart">💘</div>
+    <div class="heart">💝</div>
+    <div class="heart">💕</div>
+    <div class="heart">💗</div>
+    <div class="heart">💖</div>
+  </div>
+  
+  <div class="envelope-container" onclick="open-letter()">
+    <div class="envelope">
+      
+      
+      </div>
+      <div class="text" onclick="openletter()">
+      <p>"Tap to read my love for you!"</p> 
+</div>
+
+      <div class="letter" id="letter" style="display: none;">
+        <h2>To My Love💌</h2>
+        <p>
+          MY DEAREST ALI,💖 <br><br>
+            From the moment I met you, my life become brighter.
+            you have become my life, my peace, my strength, 
+            the reason of my smile, and my favourite person 
+            all in one day.
+            I just want you to know how deeply grateful I am to 
+            have you in my life. You make me feel loved in ways 
+            that I never imagined possible, and your presence has
+            changed my world for better. 
+            I love you endlessly and I will keep choosing you in 
+            every single day. I LOVE YOU SO MUCH MY HUBBY💕<br><br>
+            Always Yours,<br>
+            Abeer Ali💞
+          </p>
+          <button onclick="closeletter()">Close</button>
+      </div>
+</div>
+<script>
+  function openletter() {
+    document.getElementById("letter").style.display = "block";
+  }
+
+  function closeletter() {
+    document.getElementById("letter").style.display = "none";
+  }
+</script>
+ 
+</body>
+</html>
